@@ -1,0 +1,3 @@
+**© 2011 Elliot Balynn All Rights Reserved**
+
+No part of the content of this website constitutes a recommendation to apply any investment strategies presented or implied in any of the site content. No part of this website or its content should be considered any type of investment or other advice related to your personal circumstances. You must take independent financial advice from a qualified professional when making any type of financial decision which may or may not be directly related to information found on this website.
